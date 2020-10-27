@@ -2,83 +2,82 @@
 
 
 
-### **2020/10/27(화)**
+## **2020/10/27(화)**
 
-- Code convention
+#### Code convention
 
-  - [Swift Lint](https://github.com/realm/SwiftLint) 를 이용한다. 
+- [Swift Lint](https://github.com/realm/SwiftLint) 를 이용한다. 
 
-    협업에서 서로간의 코드 이해를 돕기 위해 Lint를 사용하여 Code convention을 맞췄습니다.
+  협업에서 서로간의 코드 이해를 돕기 위해 Lint를 사용하여 Code convention을 맞췄습니다.
 
-    **Allman방식**
+  **Allman방식**
 
-    ```swift
-    while x == y
-    {
-        something()
-        somethingElse()
-    }
-    ```
+  ```swift
+  while x == y
+  {
+      something()
+      somethingElse()
+  }
+  ```
 
-    **1TBS방식**
+  **1TBS방식**
 
-    ```swift
-    while x == y {
-        something()
-        somethingElse()
-    }
-    ```
+  ```swift
+  while x == y {
+      something()
+      somethingElse()
+  }
+  ```
 
-    S060_최동규는 Allman방식, S065_홍동현은 1TBS방식으로 코드를 작성하였지만, 대부분의 swift sytle guide와 애플 공식 문서에서 1TBS방식을 적용하여 1TBS방식을 따르기로 결정하였습니다.
+  S060_최동규는 Allman방식, S065_홍동현은 1TBS방식으로 코드를 작성하였지만, 대부분의 swift sytle guide와 애플 공식 문서에서 1TBS방식을 적용하여 1TBS방식을 따르기로 결정하였습니다.
 
 
 
-- Task List 양식
+#### Task List 양식
 
-  - 구글 스프레드 시트를 이용
+- 구글 스프레드 시트를 이용
 
-    일정에 따른 진행 속도를 맞추기 위해 한눈에 보기 쉬운  구글 스프레드 시트를 활용하였습니다.
+  일정에 따른 진행 속도를 맞추기 위해 한눈에 보기 쉬운  구글 스프레드 시트를 활용하였습니다.
 
-- Programmatically vs xib vs storyboard
+#### Programmatically vs xib vs storyboard
 
-  - 입력 View를 코드로 작성합니다.
+- 입력 View를 코드로 작성합니다.
 
-    입력 View는 회원가입, 로그인 화면에서 재사용이 되어, storyboard보다는 xib나 코드로 작성하는 방식이 합당하다고 생각했습니다. 또한,  xib 사용보다 코드로 작성하는 방식이 View에 대한 모든걸 제어하므로, 협업시 디버깅이 쉬워서, Programmatically 방식으로 입력 View를 만들기로 하였습니다.
+  입력 View는 회원가입, 로그인 화면에서 재사용이 되어, storyboard보다는 xib나 코드로 작성하는 방식이 합당하다고 생각했습니다. 또한,  xib 사용보다 코드로 작성하는 방식이 View에 대한 모든걸 제어하므로, 협업시 디버깅이 쉬워서, Programmatically 방식으로 입력 View를 만들기로 하였습니다.
 
-- Alamofire vs URLSession
+#### Alamofire vs URLSession
 
-  - Alamofire가 더 쉽게 구현이 가능하지만, 학습적인 관점에서 Apple의 기본 API인 URLSession을 이용하여 네트워킹 레이어를 구현하기로 하였습니다.
+- Alamofire가 더 쉽게 구현이 가능하지만, 학습적인 관점에서 Apple의 기본 API인 URLSession을 이용하여 네트워킹 레이어를 구현하기로 하였습니다.
 
-<img src="https://user-images.githubusercontent.com/54564170/97291074-c5ec0700-188c-11eb-9565-6bc7d78ce94c.png" alt="image" width="70%" />
+<img src="https://user-images.githubusercontent.com/54564170/97291074-c5ec0700-188c-11eb-9565-6bc7d78ce94c.png" alt="image" width="100%" />
 
-- 회원가입 화면 전환 방식 Modal vs Push
-  - 상대적으로 작은화면을 보여주는 Modal보단 화면 전체를 보여주는 Push가 키보드가 올라오는 상황을 고려했을때 UX 측면에서 더 합당하다고 판단하였습니다.
+#### 회원가입 화면 전환 방식 Modal vs Push
 
-- 회원가입 제목 표시 방식 NavigationBar Title vs Label
+- 상대적으로 작은화면을 보여주는 Modal보단 화면 전체를 보여주는 Push가 키보드가 올라오는 상황을 고려했을때 UX 측면에서 더 합당하다고 판단하였습니다.
 
-  - 회원가입 화면은 로그인 화면과 달리 프로토타입이 없습니다. NavigationController를 사용했기 때문에 NavigationBar Title로 회원가입 제목을 표시하기로 결정하였습니다.
+#### 회원가입 제목 표시 방식 NavigationBar Title vs Label
 
-- class final 키워드 명시
+- 회원가입 화면은 로그인 화면과 달리 프로토타입이 없습니다. NavigationController를 사용했기 때문에 NavigationBar Title로 회원가입 제목을 표시하기로 결정하였습니다.
 
-  - final을 사용하는 것이 상속받지 않는다는 명시하고, 상속하지 않을 클래스를 final 로 선언해주면 컴파일러에게 선언된 함수를 찾지 않고 직접 호출해야 한다고 알려주어 함수 호출에 의한 오버헤드를 줄여 성능을 향상시킵니다. 
+#### class final 키워드 명시
 
-    참고 [Increasing Performance by Reducing Dynamic Dispatch](https://developer.apple.com/swift/blog/?id=27)
+- final을 사용하는 것이 상속받지 않는다는 명시하고, 상속하지 않을 클래스를 final 로 선언해주면 컴파일러에게 선언된 함수를 찾지 않고 직접 호출해야 한다고 알려주어 함수 호출에 의한 오버헤드를 줄여 성능을 향상시킵니다. 
 
-- InputView width 레이아웃 제약
+  참고 [Increasing Performance by Reducing Dynamic Dispatch](https://developer.apple.com/swift/blog/?id=27)
 
-  - 화면에 비례해서 width가 조정이 되지만 최대 크기를 둬서 아이패드같은 화면이 큰 기기에서 너무 width가 길어지지 않게 제약을 두도록 구현하였습니다. 
+#### InputView width 레이아웃 제약
 
-- 메서드 네이밍 configure vs setUP
+- 화면에 비례해서 width가 조정이 되지만 최대 크기를 둬서 아이패드같은 화면이 큰 기기에서 너무 width가 길어지지 않게 제약을 두도록 구현하였습니다. 
 
-  - [Implementing Modern Collection Views](https://developer.apple.com/documentation/uikit/views_and_controls/collection_views/implementing_modern_collection_views) 의 애플 예제코드를 참고하여 configure로 네이밍을 채택하였습니다.
+#### 메서드 네이밍 configure vs setUP
 
-- 자기 자신의 프로퍼티나 메서드에 접근할 때 self 명시
+- [Implementing Modern Collection Views](https://developer.apple.com/documentation/uikit/views_and_controls/collection_views/implementing_modern_collection_views) 의 애플 예제코드를 참고하여 configure로 네이밍을 채택하였습니다.
 
-  - self 를 항상 명시한다면, 생략하는 것보다 명확하게 자기 자신의 프로퍼티나 메소드를 사용한다는 의도를 표현할 수 있습니다. 반대로, self 를 필요할 때만 명시하는 경우 코드가 간결해지고, 컴파일러에서 클로저 내부에서의 self 접근에 self 의 명시를 강제하기 때문에, 클로저 캡처로 인한 순환 참조가 발생할 가능성이 있는 부분이 눈에 띈다는 장점이 있습니다. 
+#### 자기 자신의 프로퍼티나 메서드에 접근할 때 self 명시
 
-  - Swift 5.3 부터는 클로저 내부에서 `[self]`, `[unowned self]` 와 같이 캡처 의도를 명확하게 선언하거나(`[weak self]` 제외), 순환 참조가 발생하지 않는 값 유형의 캡처에 대해선 self 의 생략이 가능합니다. 순환 참조가 발생할 가능성이 있는 경우에만 self 를 붙여야 한다는 컴파일 에러가 발생합니다. Swift 의 업데이트 방향을 봤을 때 애플에서는 self 를 생략하는 것을 권장하는 것 같아 self를 꼭 필요할 때만 명시하기로 정했습니다.
+- self 를 항상 명시한다면, 생략하는 것보다 명확하게 자기 자신의 프로퍼티나 메소드를 사용한다는 의도를 표현할 수 있습니다. 반대로, self 를 필요할 때만 명시하는 경우 코드가 간결해지고, 컴파일러에서 클로저 내부에서의 self 접근에 self 의 명시를 강제하기 때문에, 클로저 캡처로 인한 순환 참조가 발생할 가능성이 있는 부분이 눈에 띈다는 장점이 있습니다. 
 
-    참고 [SE-0269: Increase availability of implicit `self` in `@escaping` closures when reference cycles are unlikely to occur](https://github.com/apple/swift-evolution/blob/master/proposals/0269-implicit-self-explicit-capture.md)
+- Swift 5.3 부터는 클로저 내부에서 `[self]`, `[unowned self]` 와 같이 캡처 의도를 명확하게 선언하거나(`[weak self]` 제외), 순환 참조가 발생하지 않는 값 유형의 캡처에 대해선 self 의 생략이 가능합니다. 순환 참조가 발생할 가능성이 있는 경우에만 self 를 붙여야 한다는 컴파일 에러가 발생합니다. Swift 의 업데이트 방향을 봤을 때 애플에서는 self 를 생략하는 것을 권장하는 것 같아 self를 꼭 필요할 때만 명시하기로 정했습니다.
 
-  ### 
+  참고 [SE-0269: Increase availability of implicit `self` in `@escaping` closures when reference cycles are unlikely to occur](https://github.com/apple/swift-evolution/blob/master/proposals/0269-implicit-self-explicit-capture.md)
 
