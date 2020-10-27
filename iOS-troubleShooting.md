@@ -49,7 +49,7 @@
 
   - Alamofire가 더 쉽게 구현이 가능하지만, 학습적인 관점에서 Apple의 기본 API인 URLSession을 이용하여 네트워킹 레이어를 구현하기로 하였습니다.
 
-<img src="https://user-images.githubusercontent.com/54564170/97291074-c5ec0700-188c-11eb-9565-6bc7d78ce94c.png" alt="image" width="50%" />
+<img src="https://user-images.githubusercontent.com/54564170/97291074-c5ec0700-188c-11eb-9565-6bc7d78ce94c.png" alt="image" width="70%" />
 
 - 회원가입 화면 전환 방식 Modal vs Push
   - 상대적으로 작은화면을 보여주는 Modal보단 화면 전체를 보여주는 Push가 키보드가 올라오는 상황을 고려했을때 UX 측면에서 더 합당하다고 판단하였습니다.
