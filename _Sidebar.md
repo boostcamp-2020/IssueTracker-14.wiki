@@ -1,15 +1,10 @@
 ![image](https://user-images.githubusercontent.com/54564170/97474231-3c712d80-198f-11eb-9919-813b6f6f6847.png)
 # [Home](https://github.com/boostcamp-2020/IssueTracker-14/wiki)
 ### Product Backlog
-<details>
-    <summary>🕸Web</summary>
 
-</details>
-<details>
-    <summary>🍎 iOS</summary>
+ [🕸Web](https://docs.google.com/spreadsheets/d/1Y2QVA3grOjSKWSqb7ykI1j8OzxqCUCPTML66InR8Hhs/edit#gid=0)
 
-- [TroubleShooting](https://github.com/boostcamp-2020/IssueTracker-14/wiki/iOS-troubleShooting)
-</details>
+ [🍎 iOS](https://docs.google.com/spreadsheets/d/1nHaWfc6L76ExPOzucZ9sz-Z_KuWyQwXqRNDMxV8uEzo/edit#gid=1386834576)
 
 ---------------------------------------
 
