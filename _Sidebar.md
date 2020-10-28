@@ -1,5 +1,6 @@
 ![image](https://user-images.githubusercontent.com/54564170/97474231-3c712d80-198f-11eb-9919-813b6f6f6847.png)
 # [Home](https://github.com/boostcamp-2020/IssueTracker-14/wiki)
+### Progress
 <details>
     <summary> 🗣 Daily Scrum </summary>
 
@@ -21,16 +22,10 @@
 - [Week 2](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D-Week-2)
 - [Week 3](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D-Week-3)
 </details>
-<details>
-    <summary>📄 API 문서</summary>
 
-- [API 문서](https://github.com/boostcamp-2020/IssueTracker-14/wiki/API-Documentation)
-</details>
-<details>
-    <summary>🕹 기술 공유</summary>
+---------------------------------------
 
-- [기술 공유](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0-%EB%82%B4%EC%9A%A9)
-</details>
+### TroubleShooting
 <details>
     <summary>🌄 Frontend</summary>
 
@@ -44,3 +39,18 @@
 
 - [TroubleShooting](https://github.com/boostcamp-2020/IssueTracker-14/wiki/iOS-troubleShooting)
 </details>
+
+---------------------------------------
+
+### ETC
+<details>
+    <summary>📄 API 문서</summary>
+
+- [API 문서](https://github.com/boostcamp-2020/IssueTracker-14/wiki/API-Documentation)
+</details>
+<details>
+    <summary>🕹 기술 공유</summary>
+
+- [기술 공유](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0-%EB%82%B4%EC%9A%A9)
+</details>
+
