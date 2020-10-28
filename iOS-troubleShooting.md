@@ -101,3 +101,17 @@
 
 <img width="242" alt="스크린샷 2020-10-28 오후 6 27 41" src="https://user-images.githubusercontent.com/50410213/97417871-8506f780-194b-11eb-9b03-8a34e33dfb04.png">
 <img width="367" alt="스크린샷 2020-10-28 오후 6 27 52" src="https://user-images.githubusercontent.com/50410213/97417875-86382480-194b-11eb-91a8-fa995e43a7ef.png">
+
+#### 특정화면에서 NavigationBar hidden 처리
+
+```swift
+override func viewWillAppear(_ animated: Bool) {
+    super.viewWillAppear(animated)
+    navigationController?.setNavigationBarHidden(true, animated: animated)
+}
+
+override func viewWillDisappear(_ animated: Bool) {
+    super.viewWillDisappear(animated)
+    navigationController?.setNavigationBarHidden(false, animated: animated)
+}
+```
