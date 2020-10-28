@@ -81,3 +81,17 @@
 
   참고 [SE-0269: Increase availability of implicit `self` in `@escaping` closures when reference cycles are unlikely to occur](https://github.com/apple/swift-evolution/blob/master/proposals/0269-implicit-self-explicit-capture.md)
 
+
+
+## **2020/10/27(화)**
+
+
+
+#### Custom View를 배치할 때 코드로 추가 vs 스토리 보드로 추가
+
+- 스토리 보드로 전체적인 배치를 볼 수 있으므로 스토리보드로 추가를 선택했습니다.
+
+#### 비밀번호 isSecureTextEntry적용시 text textContentType  oneTimeCode로 수정
+
+- StrongPassword로 자동완성이 나와서, 비활성화하기위해서 옵션을 설정했습니다.
+
