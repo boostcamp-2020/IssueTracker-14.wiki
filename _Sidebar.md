@@ -3,6 +3,6 @@
 <details>
     <summary> 📝Daily Scrum </summary>
  
-- (Week 1)[https://github.com/boostcamp-2020/IssueTracker-14/wiki/Daily-Scrum-Week-1]
-- (Week 2)[https://github.com/boostcamp-2020/IssueTracker-14/wiki/Daily-Scrum-Week-2]
-- (Week 3)[https://github.com/boostcamp-2020/IssueTracker-14/wiki/Daily-Scrum-Week-3]
+- [Week 1](https://github.com/boostcamp-2020/IssueTracker-14/wiki/Daily-Scrum-Week-1)
+- [Week 2](https://github.com/boostcamp-2020/IssueTracker-14/wiki/Daily-Scrum-Week-2)
+- [Week 3](https://github.com/boostcamp-2020/IssueTracker-14/wiki/Daily-Scrum-Week-3)
