@@ -1,1 +1,1 @@
-test
+ⓒ 2020. BoostCamp Membership Group Project Team 14[[J090_박진영](https://github.com/Zinyon), [J153_이유택](https://github.com/lcpnine), [J165_이한주](https://github.com/2-one-week), [S060_최동규](https://github.com/ChoiDongKyu96), [S065_홍동현](https://github.com/TTOzzi)] all rights reserved.
