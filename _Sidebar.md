@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/54564170/97472075-c4a20380-198c-11eb-9a4e-419594c1b76f.png)
+![image](https://user-images.githubusercontent.com/54564170/97473735-ab9a5200-198e-11eb-99f4-b5ea5ed55b34.png)
 # [Home](https://github.com/boostcamp-2020/IssueTracker-14/wiki)
 <details>
     <summary> 📝Daily Scrum </summary>
