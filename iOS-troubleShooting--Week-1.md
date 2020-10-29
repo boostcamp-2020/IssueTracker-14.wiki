@@ -6,7 +6,7 @@
 
 #### Code convention
 
-- [Swift Lint](https://github.com/realm/SwiftLint) 를 이용한다. 
+- [Swift Lint](https://github.com/realm/SwiftLint) 를 이용합니다.
 
   협업에서 서로간의 코드 이해를 돕기 위해 Lint를 사용하여 Code convention을 맞췄습니다.
 
