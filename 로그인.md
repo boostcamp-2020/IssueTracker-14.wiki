@@ -17,6 +17,7 @@ status: 200
 ```
 {
    message: 'success',
+   nickname: '우기사랑해',
    token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImxjcG5pbmVAZ21haWwuY29tIiwicGFzc3dvcmQiOiJxbGFsZnFqc2doNDg2IiwiaWF0IjoxNTE2MjM5MDIyfQ.k5U80C275CxEqMvKhe7PtUspN39laogLI8AlnzCzIF4'
 }
 ```
