@@ -6,7 +6,6 @@
 | GET    | api/user/oauth/github | 깃헙 로그인 및 회원가입 | [링크](https://github.com/boostcamp-2020/IssueTracker-14/wiki/GitHub-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%8F-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85) |
 | POST    | api/user/oauth/apple | 애플 로그인 및 회원가입 | [링크](https://github.com/boostcamp-2020/IssueTracker-14/wiki/Apple-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%8F-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85) |
 | GET    | api/user/status | 사용자 검증 | [링크](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B2%80%EC%A6%9D) |
-| GET    | api/user/logout | 로그아웃 | [링크](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83) |
 
 ### Issue
 #### Issue CRU
