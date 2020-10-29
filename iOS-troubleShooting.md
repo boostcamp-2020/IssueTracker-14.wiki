@@ -122,4 +122,10 @@ override func viewWillDisappear(_ animated: Bool) {
     navigationController?.setNavigationBarHidden(false, animated: animated)
 }
 ```
+<br>
+## 2020/10/29(목)
+
+#### 회원가입, 로그인 화면간 관계도 제작
+
+![image](https://user-images.githubusercontent.com/54564170/97544577-2bff9800-1a0d-11eb-8e4c-d01bf161b706.png)
 
