@@ -142,7 +142,7 @@ override func viewWillDisappear(_ animated: Bool) {
 
 - 2글자 변수명을 Lint에서허용하지 않아 이를 Lint에서 빼주었습니다.
 
-### Git Merge Conflict 
+#### Git Merge Conflict 
 
 * 두명이서 작업을 나눠 진행하고 merge하는 과정에서 conflict가 발생하였습니다.
 
@@ -166,3 +166,16 @@ override func viewWillDisappear(_ animated: Bool) {
 
 변경사항에서 충돌로 잡히지 않는 두 폴더의 코드가 있었고, 이를 하나로 합쳐주어 수정하였습니다.
 
+#### 테스트코드에서 SwiftLint 룰 미적용
+
+<img width="50%" src="https://user-images.githubusercontent.com/50410213/97575882-c02f2680-1a30-11eb-82f0-a5ba0b3ba310.png">
+
+trailing-whitespace 룰을 제외했었는데, 테스트 코드에선 그대로 적용되어 경고메세지가 표시되었습니다.
+
+<img width="338" alt="스크린샷 2020-10-29 오후 9 49 10" src="https://user-images.githubusercontent.com/50410213/97575881-bf969000-1a30-11eb-8b1c-20585a500e4f.png">
+
+이를 해결하기 위해 .swiftlint.yml 파일 exclude 항목에 테스트 폴더들을 설정해뒀으나 해결되지 않았습니다.
+
+<img width="241" alt="스크린샷 2020-10-29 오후 9 49 31" src="https://user-images.githubusercontent.com/50410213/97575874-bdcccc80-1a30-11eb-9c11-ebafbb8d87e0.png">
+
+좀 더 알아보니 .swiftlint.yml 파일의 위치가 문제였으며, 프로젝트 최상단으로 이동함으로써 해결하였습니다.
