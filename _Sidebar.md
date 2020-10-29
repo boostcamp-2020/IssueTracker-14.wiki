@@ -17,7 +17,7 @@
 - [Week 3](https://github.com/boostcamp-2020/IssueTracker-14/wiki/Daily-Scrum-Week-3)
 </details>
 <details>
-    <summary>🧑🏻‍💻회의록</summary>
+    <summary>🧑🏻‍💻 회의록</summary>
 
 - [Week 1](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-Week-1)
 - [Week 2](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-Week-2)
