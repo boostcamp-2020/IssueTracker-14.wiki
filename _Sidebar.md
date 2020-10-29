@@ -8,6 +8,15 @@
 
 ---------------------------------------
 
+### Ground Rule
+ [📐 Common](https://docs.google.com/spreadsheets/d/1Y2QVA3grOjSKWSqb7ykI1j8OzxqCUCPTML66InR8Hhs/edit#gid=0)
+
+ [🕸 Web](https://docs.google.com/spreadsheets/d/1Y2QVA3grOjSKWSqb7ykI1j8OzxqCUCPTML66InR8Hhs/edit#gid=0)
+
+ [🍎 iOS](https://docs.google.com/spreadsheets/d/1nHaWfc6L76ExPOzucZ9sz-Z_KuWyQwXqRNDMxV8uEzo/edit#gid=1386834576)
+
+---------------------------------------
+
 ### Progress
 <details>
     <summary> 🗣 Daily Scrum </summary>
