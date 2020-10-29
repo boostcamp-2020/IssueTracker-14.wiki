@@ -179,3 +179,9 @@ trailing-whitespace 룰을 제외했었는데, 테스트 코드에선 그대로 
 <img width="241" alt="스크린샷 2020-10-29 오후 9 49 31" src="https://user-images.githubusercontent.com/50410213/97575874-bdcccc80-1a30-11eb-9c11-ebafbb8d87e0.png">
 
 좀 더 알아보니 .swiftlint.yml 파일의 위치가 문제였으며, 프로젝트 최상단으로 이동함으로써 해결하였습니다.
+
+## **2020/10/30(금)**
+
+#### 종종 헷갈려 Issue생성부터 Issue 완료까지의 Process를 정리하였습니다.
+![image](https://user-images.githubusercontent.com/54564170/97618704-b4f4ee80-1a62-11eb-97a9-055c79937529.png)
+
