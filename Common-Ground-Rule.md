@@ -8,12 +8,12 @@
 
 <br>
 
-# Git Branching Model
+#### Git Branching Model
 ![image (2)](https://user-images.githubusercontent.com/52521363/97140875-e5a60100-17a0-11eb-9e44-bf6c2e0b5b71.png)
 
 <br>
 
-# Commit Convention
+#### Commit Convention
     - Commit Footer에 관련 이슈 태그 (e.g. #100)
 
 | Folder 구분 | 설명                         |
@@ -43,19 +43,19 @@
 ```
 <br>
 
-# Issue Management
+#### Issue Management
 - 주 단위로 매주 월요일에 생성합니다.
 - Commit Footer에 관련 이슈 태그 (e.g. #100)를 작성합니다.
 - 그 외 상세사항은 Web, IOS팀끼리 조정합니다.
 
 <br>
 
-# CI Tool
+#### CI Tool
 - Web, IOS팀끼리 각 각 조율합니다.
 
 <br>
 
-# Wiki
+#### Wiki
 - API Documents를 작성합니다.
 - 매주 첫날 회의록을 작성합니다.
 - 매일매일 Daily Scrum History를 기록합니다.
