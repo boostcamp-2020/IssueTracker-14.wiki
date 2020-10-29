@@ -129,3 +129,10 @@ override func viewWillDisappear(_ animated: Bool) {
 
 ![image](https://user-images.githubusercontent.com/54564170/97544577-2bff9800-1a0d-11eb-8e4c-d01bf161b706.png)
 
+#### 로그인, 회원가입 UI 완료
+
+최대한 프로토타입과 유사하게 만들었습니다.
+
+<img src="https://user-images.githubusercontent.com/54564170/97546226-7da92200-1a0f-11eb-871a-d6113fad1b43.png" alt="image" width="30%" />
+<img src="https://user-images.githubusercontent.com/54564170/97546201-7255f680-1a0f-11eb-917e-753f053b0561.png" alt="image" width="30%" />
+
