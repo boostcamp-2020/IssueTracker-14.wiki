@@ -1,1 +1,1 @@
-tiOS Ground Rule
+iOS Ground Rule
