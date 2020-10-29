@@ -10,5 +10,9 @@
 - 이슈에는 Project를 등록합니다.(Pull Request에는 Project를 등록하지 않습니다.)
 - StoryBoard로 UI 제작시 가능한 페어프로그래밍을 진행합니다.
 
-### CI Tool
+#### CI Tool
 - Github Actions을 이용합니다.
+
+#### ETC
+- 페어코딩이 아닐시 PR을 보내고 상대방이 리뷰 후 Merge를 해줍니다.
+- 기능 구현시 구현방식에 대한 이유와 코드를 논리적이고 명확하게 설명할 수 있어야 한다.
