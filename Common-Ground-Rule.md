@@ -14,7 +14,7 @@
 <br>
 
 #### Commit Convention
-    - Commit Footer에 관련 이슈 태그 (e.g. #100)
+
 
 | Folder 구분 | 설명                         |
 | ----------- | ---------------------------- |
