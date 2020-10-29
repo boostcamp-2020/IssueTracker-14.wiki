@@ -137,3 +137,7 @@ override func viewWillDisappear(_ animated: Bool) {
 <img src="https://user-images.githubusercontent.com/54564170/97546226-7da92200-1a0f-11eb-871a-d6113fad1b43.png" alt="image" width="30%" />
 <img src="https://user-images.githubusercontent.com/54564170/97546201-7255f680-1a0f-11eb-917e-753f053b0561.png" alt="image" width="30%" />
 
+#### SwiftLint 변수명 3글자 이상 수정
+![image](https://user-images.githubusercontent.com/54564170/97563414-5b6ece80-1a26-11eb-8e75-4d3b923fcb62.png)
+
+- 2글자 변수명을 Lint에서허용하지 않아 이를 Lint에서 빼주었습니다.
