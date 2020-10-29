@@ -141,3 +141,6 @@ override func viewWillDisappear(_ animated: Bool) {
 ![image](https://user-images.githubusercontent.com/54564170/97563414-5b6ece80-1a26-11eb-8e75-4d3b923fcb62.png)
 
 - 2글자 변수명을 Lint에서허용하지 않아 이를 Lint에서 빼주었습니다.
+
+### Git Merge Conflict 
+![image](https://user-images.githubusercontent.com/54564170/97564077-5b230300-1a27-11eb-80db-3997107b9d48.png)
