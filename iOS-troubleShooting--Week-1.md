@@ -143,8 +143,26 @@ override func viewWillDisappear(_ animated: Bool) {
 - 2글자 변수명을 Lint에서허용하지 않아 이를 Lint에서 빼주었습니다.
 
 ### Git Merge Conflict 
-![image](https://user-images.githubusercontent.com/54564170/97564077-5b230300-1a27-11eb-80db-3997107b9d48.png)
-![image](https://user-images.githubusercontent.com/54564170/97564224-94f40980-1a27-11eb-856a-7fc31c256630.png)
-![image](https://user-images.githubusercontent.com/54564170/97564380-d7b5e180-1a27-11eb-9b35-6e470e82fa48.png)
-![image](https://user-images.githubusercontent.com/54564170/97564455-f61bdd00-1a27-11eb-957b-9bd2301448bc.png)
-![image](https://user-images.githubusercontent.com/54564170/97564567-1d72aa00-1a28-11eb-8743-eba2cfec2512.png)
+
+* 두명이서 작업을 나눠 진행하고 merge하는 과정에서 conflict가 발생하였습니다.
+
+<img width="100%" src="https://user-images.githubusercontent.com/54564170/97564077-5b230300-1a27-11eb-80db-3997107b9d48.png">
+<br>
+
+* 확인해보니 서로 Model 폴더를 생성하여서 두 폴더의 해시값이 달라서 생기는 문제였습니다.
+
+<img width="50%" src="https://user-images.githubusercontent.com/54564170/97564224-94f40980-1a27-11eb-856a-7fc31c256630.png"><img width="50%" src="https://user-images.githubusercontent.com/54564170/97564380-d7b5e180-1a27-11eb-9b35-6e470e82fa48.png">
+<br>
+<img width="50%" src="https://user-images.githubusercontent.com/54564170/97564455-f61bdd00-1a27-11eb-957b-9bd2301448bc.png"><img width="50%" src="https://user-images.githubusercontent.com/54564170/97564567-1d72aa00-1a28-11eb-8743-eba2cfec2512.png">
+<br>
+
+폴더를 하나만 남겨서 모든 Confilict를 해결하고 merge 하였습니다.
+
+<img width="20%" src="https://user-images.githubusercontent.com/54564170/97570912-fcf81f00-1a2a-11eb-9a54-902937261f5f.png"><img width="20%" src="https://user-images.githubusercontent.com/54564170/97570924-fe294c00-1a2a-11eb-89be-0f728ef8b5f4.png"><img width="60%" src="https://user-images.githubusercontent.com/54564170/97570984-02ee0000-1a2b-11eb-86e0-2a86c55fe72c.png">
+
+* 두개의 폴더를 통합하여 해결되었다고 생각하고 merge를 진행했었는데, Xcode에서 폴더안에 파일을 인식하지 못하는 문제가 있었습니다.
+
+<img width="50%" src="https://user-images.githubusercontent.com/50410213/97568428-56ac1980-1a2a-11eb-9102-5f491127c4ac.png"><img width="50%" src="https://user-images.githubusercontent.com/50410213/97568640-64619f00-1a2a-11eb-98a1-1f6e22063939.png">
+
+변경사항에서 충돌로 잡히지 않는 두 폴더의 코드가 있었고, 이를 하나로 합쳐주어 수정하였습니다.
+
