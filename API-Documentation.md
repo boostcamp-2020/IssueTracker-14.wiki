@@ -7,3 +7,50 @@
 | POST    | api/user/oAuth/apple | 애플 로그인 및 회원가입 | [링크](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%EC%95%A0%ED%94%8C-%EB%A1%9C%EA%B7%B8%EC%9D%B8) |
 | GET    | api/user/status | 사용자 검증 | [링크](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B2%80%EC%A6%9D) |
 | GET    | api/user/logout | 로그아웃 | [링크](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83) |
+
+### Issue
+#### Issue CRU
+| 메소드 | 경로                                      | 짧은 설명                       |
+| ------ | ----------------------------------------- | ------------------------------- |
+| GET    | api/issue | Issue 불러오기 |
+| POST    | api/issue | Issue 생성 |
+| PUT    | api/issue/:issueid | Issue 수정 | 
+
+
+#### Comment CRUD
+| 메소드 | 경로                                      | 짧은 설명                       |
+| ------ | ----------------------------------------- | ------------------------------- |
+| GET    | api/issue/:issueid/comment | Comment 불러오기 |
+| POST    | api/issue/:issueid/comment | Comment 추가 |
+| PUT    | api/issue/:issueid/comment/:commentid | Comment 수정 | 
+| DELETE    | api/issue/:issueid/comment/:commentid | Comment 삭제 | 
+
+#### Assignee CRD
+| 메소드 | 경로                                      | 짧은 설명                       |
+| ------ | ----------------------------------------- | ------------------------------- |
+| GET    | api/issue/:issueid/assignee | Assignee 불러오기 |
+| POST    | api/issue/:issueid/assignee | Assignee 추가 |
+| DELETE    | api/issue/:issueid/assignee/:assineeid | Assignee 삭제 | 
+
+#### Label CRD
+| 메소드 | 경로                                      | 짧은 설명                       |
+| ------ | ----------------------------------------- | ------------------------------- |
+| GET    | api/issue/:issueid/label | Assignee 불러오기 |
+| POST    | api/issue/:issueid/label | Assignee 추가 |
+| DELETE    | api/issue/:issueid/label/:labelid | Assignee 삭제 | 
+
+### Label
+| 메소드 | 경로                                      | 짧은 설명                       |
+| ------ | ----------------------------------------- | ------------------------------- |
+| GET    | api/label | label 불러오기 |
+| POST    | api/label | label 생성 |
+| PUT    | api/label/:labelid | label 수정 | 
+| DELETE    | api/label/:labelid | label 삭제 | 
+
+### Milestone
+| 메소드 | 경로                                      | 짧은 설명                       |
+| ------ | ----------------------------------------- | ------------------------------- |
+| GET    | api/milestone | milestone 불러오기 |
+| POST    | api/milestone | milestone 생성 |
+| PUT    | api/milestone/:milestone | milestone 수정 | 
+| DELETE    | api/milestone/:milestone | milestone 삭제 | 
