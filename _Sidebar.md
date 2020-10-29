@@ -45,7 +45,9 @@
 <details>
     <summary>🍎 iOS</summary>
 
-- [TroubleShooting](https://github.com/boostcamp-2020/IssueTracker-14/wiki/iOS-troubleShooting)
+- [Week 1](https://github.com/boostcamp-2020/IssueTracker-14/wiki/iOS-troubleShooting--Week-1)
+- [Week 2](https://github.com/boostcamp-2020/IssueTracker-14/wiki/iOS-troubleShooting--Week-2)
+- [Week 3](https://github.com/boostcamp-2020/IssueTracker-14/wiki/iOS-troubleShooting--Week-3)
 </details>
 
 ---------------------------------------
