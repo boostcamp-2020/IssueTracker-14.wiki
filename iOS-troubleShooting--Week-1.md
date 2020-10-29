@@ -145,3 +145,6 @@ override func viewWillDisappear(_ animated: Bool) {
 ### Git Merge Conflict 
 ![image](https://user-images.githubusercontent.com/54564170/97564077-5b230300-1a27-11eb-80db-3997107b9d48.png)
 ![image](https://user-images.githubusercontent.com/54564170/97564224-94f40980-1a27-11eb-856a-7fc31c256630.png)
+![image](https://user-images.githubusercontent.com/54564170/97564380-d7b5e180-1a27-11eb-9b35-6e470e82fa48.png)
+![image](https://user-images.githubusercontent.com/54564170/97564455-f61bdd00-1a27-11eb-957b-9bd2301448bc.png)
+![image](https://user-images.githubusercontent.com/54564170/97564567-1d72aa00-1a28-11eb-8743-eba2cfec2512.png)
