@@ -53,11 +53,11 @@
 ---------------------------------------
 
 ### Ground Rule
- [📐 Common](https://docs.google.com/spreadsheets/d/1Y2QVA3grOjSKWSqb7ykI1j8OzxqCUCPTML66InR8Hhs/edit#gid=0)
+ [📐 Common](https://github.com/boostcamp-2020/IssueTracker-14/wiki/Common-Ground-Rule)
 
- [🕸 Web](https://docs.google.com/spreadsheets/d/1Y2QVA3grOjSKWSqb7ykI1j8OzxqCUCPTML66InR8Hhs/edit#gid=0)
+ [🕸 Web](https://github.com/boostcamp-2020/IssueTracker-14/wiki/Web-Ground-Rule)
 
- [🍎 iOS](https://docs.google.com/spreadsheets/d/1nHaWfc6L76ExPOzucZ9sz-Z_KuWyQwXqRNDMxV8uEzo/edit#gid=1386834576)
+ [🍎 iOS](https://github.com/boostcamp-2020/IssueTracker-14/wiki/iOS-Ground-Rule)
 
 ---------------------------------------
 
