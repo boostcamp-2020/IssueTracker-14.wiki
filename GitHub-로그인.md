@@ -1,0 +1,15 @@
+### GitHub 로그인
+| 메소드 | 경로                                      | 짧은 설명                       |
+| ------ | ----------------------------------------- | ------------------------------- |
+| GET    | api/user/oAuth/github | 깃헙 로그인 및 회원가입|
+
+
+### Response
+status: 200
+
+```
+{
+   message: 'success',
+   token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImxjcG5pbmVAZ21haWwuY29tIiwicGFzc3dvcmQiOiJxbGFsZnFqc2doNDg2IiwiaWF0IjoxNTE2MjM5MDIyfQ.k5U80C275CxEqMvKhe7PtUspN39laogLI8AlnzCzIF4'
+}
+```
