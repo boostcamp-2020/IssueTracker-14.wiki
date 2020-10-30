@@ -104,7 +104,7 @@
 
 #### StackView 내부의 버튼 고정값 너비 clipping 경고 메세지
 
-- StackView 내부에 고정 너비를 가진 버튼 두개를 추가하는 방식으로 배치했는데, 두 버튼이 겹칠수도 있다는 경고메세지가 나왔습니다. 이를 해결하기 위해 너비를 고정으로 주지 않고 최소값으로 설정하여 해결하였습니다.
+- StackView 내부에 고정 너비를 가진 버튼 두개를 추가하는 방식으로 배치했는데, 두 버튼이 겹칠수도 있다는 경고 메세지가 나왔습니다. 이를 해결하기 위해 너비를 고정으로 주지 않고 최소값으로 설정하여 해결하였습니다.
 
 <img width="242" alt="스크린샷 2020-10-28 오후 6 27 41" src="https://user-images.githubusercontent.com/50410213/97417871-8506f780-194b-11eb-9b03-8a34e33dfb04.png">
 <img width="367" alt="스크린샷 2020-10-28 오후 6 27 52" src="https://user-images.githubusercontent.com/50410213/97417875-86382480-194b-11eb-91a8-fa995e43a7ef.png">
@@ -170,7 +170,7 @@ override func viewWillDisappear(_ animated: Bool) {
 
 <img width="50%" src="https://user-images.githubusercontent.com/50410213/97575882-c02f2680-1a30-11eb-82f0-a5ba0b3ba310.png">
 
-trailing-whitespace 룰을 제외했었는데, 테스트 코드에선 그대로 적용되어 경고메세지가 표시되었습니다.
+trailing-whitespace 룰을 제외했었는데, 테스트 코드에선 그대로 적용되어 경고 메세지가 표시되었습니다.
 
 <img width="338" alt="스크린샷 2020-10-29 오후 9 49 10" src="https://user-images.githubusercontent.com/50410213/97575881-bf969000-1a30-11eb-8b1c-20585a500e4f.png">
 
