@@ -30,6 +30,13 @@
 - [Week 2](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D-Week-2)
 - [Week 3](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D-Week-3)
 </details>
+<details>
+    <summary>🤼 피어세션</summary>
+
+- [Week 1](https://github.com/boostcamp-2020/IssueTracker-14/wiki/Peer-Session-Week-1)
+- [Week 2](https://github.com/boostcamp-2020/IssueTracker-14/wiki/Peer-Session-Week-2)
+- [Week 3](https://github.com/boostcamp-2020/IssueTracker-14/wiki/Peer-Session-Week-3)
+</details>
 
 ---------------------------------------
 
