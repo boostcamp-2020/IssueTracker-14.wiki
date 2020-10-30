@@ -44,6 +44,8 @@
 <details>
     <summary>🌄 Frontend</summary>
 
+- [Nginx](https://github.com/boostcamp-2020/IssueTracker-14/wiki/Nginx)
+
 </details>
 <details>
     <summary>⚙️ Backend</summary>
