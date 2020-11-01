@@ -81,6 +81,6 @@
     <summary>🕹 기술 공유</summary>
 
 - [Docker](https://github.com/boostcamp-2020/IssueTracker-14/wiki/Docker)
-- [기술 공유](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0-%EB%82%B4%EC%9A%A9)
+- [Jenkins로 Docker 자동 배포](https://github.com/boostcamp-2020/IssueTracker-14/wiki/Jenkins%EB%A1%9C-Docker-%EC%9E%90%EB%8F%99%EB%B0%B0%ED%8F%AC)
 </details>
 
