@@ -34,9 +34,9 @@
 #### Label CRD
 | 메소드 | 경로                                      | 짧은 설명                       |
 | ------ | ----------------------------------------- | ------------------------------- |
-| GET    | api/issue/:issueid/label | Assignee 불러오기 |
-| POST    | api/issue/:issueid/label | Assignee 추가 |
-| DELETE    | api/issue/:issueid/label/:labelid | Assignee 삭제 | 
+| GET    | api/issue/:issueid/label | Label 불러오기 |
+| POST    | api/issue/:issueid/label | Label 추가 |
+| DELETE    | api/issue/:issueid/label/:labelid | Label 삭제 | 
 
 ### Label
 | 메소드 | 경로                                      | 짧은 설명                       |
