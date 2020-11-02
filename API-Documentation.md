@@ -41,8 +41,8 @@
 #### Milestone CD
 | 메소드 | 경로                                      | 짧은 설명                       |
 | ------ | ----------------------------------------- | ------------------------------- |
-| POST    | api/issue/:issueid/milestone | Milestone 추가 |
-| DELETE    | api/issue/:issueid/milestone/:milestoneid | Milestone 삭제 | 
+| PUT    | api/issue/:issueid/milestone/:milestoneid | Milestone 할당 |
+| DELETE    | api/issue/:issueid/milestone/ | Milestone 삭제 | 
 
 ## Label
 | 메소드 | 경로                                      | 짧은 설명                       | 링크 |
