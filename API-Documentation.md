@@ -45,12 +45,12 @@
 | DELETE    | api/issue/:issueid/milestone/:milestoneid | Milestone 삭제 | 
 
 ## Label
-| 메소드 | 경로                                      | 짧은 설명                       |
-| ------ | ----------------------------------------- | ------------------------------- |
-| GET    | api/label | label 불러오기 |
-| POST    | api/label | label 생성 |
-| PUT    | api/label/:labelid | label 수정 | 
-| DELETE    | api/label/:labelid | label 삭제 | 
+| 메소드 | 경로                                      | 짧은 설명                       | 링크 |
+| ------ | ----------------------------------------- | ------------------------------- | --- |
+| GET    | api/label | label 불러오기 | [링크](https://github.com/boostcamp-2020/IssueTracker-14/wiki/label-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0) |
+| POST    | api/label | label 생성 | [링크](https://github.com/boostcamp-2020/IssueTracker-14/wiki/label-%EC%83%9D%EC%84%B1) |
+| PUT    | api/label/:labelid | label 수정 | [링크](https://github.com/boostcamp-2020/IssueTracker-14/wiki/label-%EC%88%98%EC%A0%95) |
+| DELETE    | api/label/:labelid | label 삭제 | [링크](https://github.com/boostcamp-2020/IssueTracker-14/wiki/label-%EC%82%AD%EC%A0%9C) |
 
 ## Milestone
 | 메소드 | 경로                                      | 짧은 설명                       |
