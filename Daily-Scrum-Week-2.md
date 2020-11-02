@@ -19,6 +19,7 @@
 #### 오늘 할 일
 * Jenkins를 활용한 Webpack의 Nginx로의 자동배포 마무리
 * Backend, Frontend 코드들 살펴보기
++ 리액트 공부
 
 ### J165 이한주
 
