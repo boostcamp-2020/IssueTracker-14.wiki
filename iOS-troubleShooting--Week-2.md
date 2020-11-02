@@ -15,7 +15,7 @@
 <img width="30%" alt="스크린샷 2020-11-02 오후 9 00 38" src="https://user-images.githubusercontent.com/50410213/97875332-9130f180-1d5d-11eb-9fcb-e003ce5e9820.png">
 
 
-#### http에서 요청이 안받아와졌습니다.
+#### http 응답 에러
 
 - 문제 1
 
