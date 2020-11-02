@@ -3,4 +3,7 @@
 - 로그인 iOS와 연결
 - 유효성 검증
 - 컴포넌트 설계
-- Backend 설계 완료
+  - Routes 정리
+  - 각 화면을 컴포넌트로 분리
+  - atomic component로 재사용 가능한 것들 고민해보기
+- Backend API 구현
