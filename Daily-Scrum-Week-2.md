@@ -14,9 +14,11 @@
 
 ### J153 이유택
 #### 어제 한 일
-
+* Jenkins를 활용한 Webpack의 Nginx로의 자동배포
 
 #### 오늘 할 일
+* Jenkins를 활용한 Webpack의 Nginx로의 자동배포 마무리
+* Backend, Frontend 코드들 살펴보기
 
 ### J165 이한주
 
