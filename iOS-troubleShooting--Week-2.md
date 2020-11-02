@@ -14,6 +14,7 @@
 
 <img width="30%" alt="스크린샷 2020-11-02 오후 9 00 38" src="https://user-images.githubusercontent.com/50410213/97875332-9130f180-1d5d-11eb-9fcb-e003ce5e9820.png">
 
+<br>
 
 #### http 응답 에러
 
@@ -37,4 +38,87 @@ plist App Transport Security Settings에 Allow Arbitrary Loads = true로 수정
   urlRequest.setValue("application/json", forHTTPHeaderField: "Content-Type")
   ```
 
-  
+
+<br>
+
+#### ViewController 전환 방식 Coordinator Pattern 사용
+
+<img width="100%" alt="coordinator" src="https://user-images.githubusercontent.com/54564170/97906996-eda90680-1d87-11eb-8849-38521f281157.png">
+
+Corrdinator Pattern을 사용하면 ViewController는 이전과 이후에 어떤 ViewController를 처리할지 모르게 할 수 있습니다. 따라서 아래와 같은 장점이 있습니다.
+
+- ViewController 재사용성 향상
+- 화면간의 연결 의존성 분리
+-  단일 책임 원칙 준수
+
+
+<br>
+
+#### ViewController 종속성 주입 (dependency injection)
+
+UI를 StoryBoard로 만들었을 시 이에 대응하는 ViewController에 종속성 주입이 어려워집니다. instantiateViewController의 creator를 이용합니다.
+
+
+```swift
+func instantiateViewController<ViewController>(identifier: String, creator: ((NSCoder) -> ViewController?)? = nil) -> ViewController where ViewController : UIViewController
+
+```
+참고: [instantiateviewcontroller](https://developer.apple.com/documentation/uikit/uistoryboard/3213989-instantiateviewcontroller)
+iOS 13.0+을 유의합니다.
+
+```swift
+init?(coder: NSCoder, useCase: LoginUseCaseType) {
+	loginUseCase = useCase
+	super.init(coder: coder)
+	}
+    
+required init?(coder: NSCoder) {
+  fatalError("This viewController must be init with useCase.")
+}
+```
+
+ 이렇게 initalize를 만들어주면 ,StoryBoard로 구현한 IBOutlet을 그대로 가져가면서 종속성 주입을 할 수 있습니다.
+
+dependency injection를 적용하면 아래와 같은 장점이 있습니다.
+
+- 단일 책임 원칙 준수 (Separation of concerns)
+- 코드 재사용성 향상
+
+- 코드 가독성 향상
+
+- 목객체를 이용한 단위테스트가 용이
+
+<br>
+
+#### AppDelegate vs SceneDelegate
+
+Coordinator Pattern을 이용하면 Inital View Controller를 스토리보드로 하지 않고 코드로 불러와야 합니다. 
+
+iOS13이전의 버전은 AppDelegate밖에 없기 때문에 자료를 찾아가면서 헷갈리는 경우가 있어 차이를 정리합니다.
+iOS13부터는 AppDelegate에서 UI Lifecycle을 관리하는 역할을 Scene Delegate로 빼주었습니다. 이를 이용해 multi window 앱을 만들 수 있습니다.(split View) 
+
+
+기존에 Appdelegate에서 썼던 코드입니다. 이를 SceneDelegate로 옮겨줍니다
+
+```swift
+//func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: //[UIApplication.LaunchOptionsKey: Any]?) -> Bool 내에 선언
+
+// AppDelegate
+window.rootViewController = MyRootViewController()
+window = UIWindow(frame: UIScreen.main.bounds) 
+window.makeKeyAndVisible()
+```
+
+SceneDelegate에서는 반드시 아래와 같이 `UIWindowScene`을 이용하여 window를 만들어줘야합니다.
+
+```swift
+guard let windowScene = scene as? UIWindowScene else { return }
+//func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) 내에 선언
+
+ // SceneDelegate
+guard let windowScene = scene as? UIWindowScene else { return }
+window.rootViewController = MyRootViewController()
+window = UIWindow(windowScene: windowScene)
+window.makeKeyAndVisible()
+```
+
