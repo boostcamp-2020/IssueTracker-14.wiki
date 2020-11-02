@@ -7,7 +7,8 @@
 ```
 {
     email: 'lcpnine@gmail.com'
-    password: 'qlalfqjsgh486'
+    name: '우기'
+    hashcode: 'qlalfqjsgh486'
 }
 ```
 
