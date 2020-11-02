@@ -1,4 +1,4 @@
-### User
+## User
 | 메소드 | 경로                                      | 짧은 설명                       | 링크 |
 | ------ | ----------------------------------------- | ------------------------------- | --- |
 | POST    | api/user/signup | 회원가입 |[링크](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85) |
@@ -7,7 +7,7 @@
 | POST    | api/user/oauth/apple | 애플 로그인 및 회원가입 | [링크](https://github.com/boostcamp-2020/IssueTracker-14/wiki/Apple-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%8F-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85) |
 | GET    | api/user/status | 사용자 검증 | [링크](https://github.com/boostcamp-2020/IssueTracker-14/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B2%80%EC%A6%9D) |
 
-### Issue
+## Issue
 #### Issue CRU
 | 메소드 | 경로                                      | 짧은 설명                       |
 | ------ | ----------------------------------------- | ------------------------------- |
@@ -38,7 +38,13 @@
 | POST    | api/issue/:issueid/label | Label 추가 |
 | DELETE    | api/issue/:issueid/label/:labelid | Label 삭제 | 
 
-### Label
+#### Milestone CD
+| 메소드 | 경로                                      | 짧은 설명                       |
+| ------ | ----------------------------------------- | ------------------------------- |
+| POST    | api/issue/:issueid/milestone | Milestone 추가 |
+| DELETE    | api/issue/:issueid/milestone/:milestoneid | Milestone 삭제 | 
+
+## Label
 | 메소드 | 경로                                      | 짧은 설명                       |
 | ------ | ----------------------------------------- | ------------------------------- |
 | GET    | api/label | label 불러오기 |
@@ -46,7 +52,7 @@
 | PUT    | api/label/:labelid | label 수정 | 
 | DELETE    | api/label/:labelid | label 삭제 | 
 
-### Milestone
+## Milestone
 | 메소드 | 경로                                      | 짧은 설명                       |
 | ------ | ----------------------------------------- | ------------------------------- |
 | GET    | api/milestone | milestone 불러오기 |
