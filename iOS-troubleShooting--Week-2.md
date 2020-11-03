@@ -128,6 +128,15 @@ window.makeKeyAndVisible()
 - 아래와 같은 패턴을 적용하였습니다.
 ![image](https://user-images.githubusercontent.com/54564170/98032745-cfaad700-1e57-11eb-8cc9-e3f4e8300be1.png)
 
+#### UI 밑그림 완료
+<img width="20%" alt="img-1 2020-11-04 오전 4 49 19" src="https://user-images.githubusercontent.com/54564170/98033720-3f6d9180-1e59-11eb-83ca-465f332ee56f.png">
+
+<img width="20%" alt="img-1 2020-11-04 오전 4 49 23" src="https://user-images.githubusercontent.com/54564170/98033672-341a6600-1e59-11eb-9e1e-77cefc415689.png">
+
+<img width="20%" alt="img-1 2020-11-04 오전 4 49 30" src="https://user-images.githubusercontent.com/54564170/98033650-2d8bee80-1e59-11eb-9f45-8d934cd20177.png">
+
+<img width="20%" alt="img-1 2020-11-04 오전 4 49 26" src="https://user-images.githubusercontent.com/54564170/98033662-31b80c00-1e59-11eb-8ae3-e88a2abe52a0.png">
+
 #### Compositional Layout 적용
 - TO DO
 #### git Action 적용
