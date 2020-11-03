@@ -109,7 +109,18 @@ docker run -p 3000:3000 -d <username>/tagname
 
 도커가 컨테이너 내의 3000포트(뒤)를 머신의 3000포트(앞)로 매핑한 것이다.
 
+``` bash
+cd server/
+sudo docker build -t jy2045/issue-tracker .
+sudo docker push jy2045/issue-tracker
+```
 
+``` bash
+sudo docker stop issue-tracker
+sudo docker rm -f issue-tracker
+sudo docker pull jy2045/issue-tracker
+sudo docker run --name issue-tracker -d -p 3000:3000 jy2045/issue-tracker
+```
 
 #### reference
 
