@@ -122,3 +122,14 @@ window = UIWindow(windowScene: windowScene)
 window.makeKeyAndVisible()
 ```
 
+## 2020/11/3(화)
+
+#### 복잡한 Cordinator 패턴 적용
+- 아래와 같은 패턴을 적용하였습니다.
+![image](https://user-images.githubusercontent.com/54564170/98032745-cfaad700-1e57-11eb-8cc9-e3f4e8300be1.png)
+
+#### Compositional Layout 적용
+- TO DO
+#### git Action 적용
+- TO DO
+
