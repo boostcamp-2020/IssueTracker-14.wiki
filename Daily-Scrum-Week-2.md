@@ -110,3 +110,61 @@
 - 이슈 목록 화면 UI 구현
 - 바뀐 구조에 맞게 테스트 코드 수정
 
+## 11/04(수)
+
+### J090 박진영
+
+#### 어제 한 일
+* Issue 조회 API 구현
+* API 데이터 수정
+* 페어 프로그래밍
+* React Atomic Design 공부
+
+
+#### 오늘 할 일
+* Atomic Design 적용
+* 로그인 화면 구현하기 
+
+### J153 이유택
+
+#### 어제 한 일
+* Comments Sequelize.fn이용하여 길이로 변환하기 => 실패
+* React Atomic Design으로 로그인 페이지 구성하기 => React Atomic Design 공부중
+* Issue API 필요한 attribute만 남기기
+* 페어 프로그래밍
+
+#### 오늘 할 일
+* React Atomic Design 공부하기
+* React Atomic Design으로 로그인 페이지 구성하기
+
+### J165 이한주
+
+#### 어제 한 일
+* 
+
+#### 오늘 한 일
+* 
+
+### S060 최동규
+
+#### 어제 한 일
+- Git Actions 적용
+- UI 틀 생성
+- Coordinator 패턴 확장
+#### 오늘 할 일
+- 온라인 코딩
+- 이슈 기능 구현
+- 테스트 코드 적용
+
+### S065 홍동현
+
+#### 어제 한 일
+- Git Actions 적용
+- xib로 cell UI 구현
+- CollectionView CompositionalLayout 적용
+- DiffableDataSource 공부
+#### 오늘 할 일
+- 온라인 코딩
+- 이슈 데이터 로드 구현
+- 테스트 코드 작성
+
