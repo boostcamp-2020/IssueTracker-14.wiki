@@ -140,10 +140,13 @@
 ### J165 이한주
 
 #### 어제 한 일
-* 
+* Issue 조회 API 구현
+* API 데이터 수정
+* 페어 프로그래밍
 
 #### 오늘 한 일
-* 
+* React Atomic Design 공부하기
+* React Atomic Design으로 로그인 페이지 구성하기
 
 ### S060 최동규
 
