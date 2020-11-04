@@ -137,8 +137,28 @@ window.makeKeyAndVisible()
 
 <img width="20%" alt="img-1 2020-11-04 오전 4 49 26" src="https://user-images.githubusercontent.com/54564170/98033662-31b80c00-1e59-11eb-8ae3-e88a2abe52a0.png">
 
-#### Compositional Layout 적용
-- TO DO
+#### CollectionView Cell Swipe Action
+
+<img width="50%" alt="스크린샷 2020-11-04 오전 10 12 32" src="https://user-images.githubusercontent.com/50410213/98058334-c8032680-1e87-11eb-905e-cecf13de55d1.png">
+
+wwdc의 예제에서는 UICollectionViewListCell의 trailingSwipeActionsConfiguration 프로퍼티에 UISwipeActionsConfiguration을 할당해줌으로써 Swipe Action을 적용했는데, 예제를 따라 구현하려니 UICollectionViewListCell에  trailingSwipeActionsConfiguration 프로퍼티가 없었습니다.
+
+https://developer.apple.com/forums/thread/653542
+
+http://codeworkshop.net/objc-diff/sdkdiffs/ios/14.0b2/UIKit.html
+
+정보를 찾아보니 UICollectionViewListCell에 있던 swipeActionsConfiguration들이 UICollectionLayoutListConfiguration로 옮겨졌었습니다.
+
+```swift
+var config = UICollectionLayoutListConfiguration(appearance: .plain)
+let action = UIContextualAction(style: .destructive, title: "Close", handler: { _, _, _  in })
+config.trailingSwipeActionsConfigurationProvider = { indexPath in
+    return UISwipeActionsConfiguration(actions: [action])
+}
+```
+
+변경된 API에 맞게 UICollectionLayoutListConfiguration에서 SwipeAction을 설정해주어 해결하였습니다.
+
 #### git Action 적용
 - TO DO
 
