@@ -162,3 +162,27 @@ config.trailingSwipeActionsConfigurationProvider = { indexPath in
 #### git Action 적용
 - TO DO
 
+## 2020/11/4(수)
+
+#### Swipe 액션으로 이슈를 Close할 때 데이터 동기화가 잘 되지 않던 문제
+
+Swipe 액션으로 이슈를 Close 하는 기능을 서버와 연동하면서 데이터와 CollectionView에 표시되는 데이터가 일치하지 않아 생기는 문제가 있었습니다.
+
+셀을 삭제한 후 데이터가 맞지 않아 빈 셀이 생겨버린 모습
+
+<img width="40%" alt="스크린샷 2020-11-04 오후 11 24 41" src="https://user-images.githubusercontent.com/50410213/98123251-f2d79400-1ef4-11eb-8b54-1bb0c93be57b.png">
+
+여러명의 유저가 사용하는 앱이라 동시에 데이터에 변경이 생겼을 때를 대비해 Close 액션이 발생하면 Close 요청을 서버에 보내고, 응답으로 성공이 오면 다시 전체 리스트 로드 요청을 보내 전체 데이터를 받아 렌더링하는 방식으로 구현하였었습니다.
+
+<img width="652" alt="스크린샷 2020-11-04 오후 11 44 07" src="https://user-images.githubusercontent.com/50410213/98125836-3f709e80-1ef8-11eb-96c0-b07f2a0e2f1a.png">
+
+이 과정에서 서버와 요청을 두번 주고받게 되는데, 그 찰나의 순간에 CollectionView에서는 SwipeAction이 발생한 채 멈춰있게 되어 셀 렌더링에 문제가 발생했습니다.
+
+<img width="641" alt="스크린샷 2020-11-04 오후 11 44 12" src="https://user-images.githubusercontent.com/50410213/98125380-c3765680-1ef7-11eb-9bae-17b3830ebd7e.png">
+
+이를 해결하기 위해 첫번째 Close 요청에 성공 응답이 오면, 로컬의 데이터를 먼저 Close로 수정한 채 CollectionView를 리로드하고, 전체 데이터 요청에 대한 응답이 오면 다시 변경된 데이터에 맞게 셀을 그리도록 수정하여 해결하였습니다.
+
+CollectionView를 여러번 리로드하여 비효율적이라고 생각할 수 있지만, DiffableDataSource를 적용하였으므로 서버에서 받아온 데이터에 변동이 없다면, 데이터소스의 스냅샷에 변동사항이 없어 CollectionView를 다시 리로드하지 않아 불필요한 리로드는 발생하지 않습니다.
+
+
+
