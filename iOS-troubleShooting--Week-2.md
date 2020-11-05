@@ -235,3 +235,63 @@ func testSuccess() {
 
 XCTestExpectation을 만들어주고 wats(for:timeout:)을 활용해 5초동안 expectation을 기다리도록 설정해주었습니다. 네트워킹에 성공하여 원하는 데이터를 받아왔을 때 fullfill을 호출해주어, 네트워크 통신이 완료될 때 까지 5초동안 테스트케이스가 끝나지 않고 기다리도록 작성하였습니다.
 
+## 2020/11/6(금)
+
+#### 이슈 내용 셀 Border 설정 문제
+
+기획서의 UI에 맞게 테이블 뷰 셀의 Border를 탑, 바텀에 설정해주려고 했습니다.
+
+```swift
+private extension IssueDetailTableViewCell {
+    func configure() {
+        let topBorder = CALayer()
+        topBorder.backgroundColor = UIColor.blue.cgColor
+        topBorder.frame = CGRect(x: contentView.frame.minX,
+                                 y: contentView.frame.minY,
+                                 width: contentView.frame.width,
+                                 height: 1)
+        contentView.layer.addSublayer(topBorder)
+        let bottomBorder = CALayer()
+        bottomBorder.backgroundColor = UIColor.red.cgColor
+        bottomBorder.frame = CGRect(x: contentView.frame.minX,
+                                    y: contentView.frame.maxY,
+                                    width: contentView.frame.width,
+                                    height: 1)
+        contentView.layer.addSublayer(bottomBorder)
+    }
+}
+```
+
+레이어를 만들어 위치를 탑, 바텀으로 맞춰주고 레이어 추가하는 방식으로 구현하였는데, 바텀 레이어가 화면에 표시되지 않는 문제가 있었습니다. 확실한 구분을 위해 탑의 레이어는 파랑색, 바텀의 레이어는 빨강색으로 설정해주었습니다.
+
+<img width="40%" src="https://user-images.githubusercontent.com/50410213/98282995-5b506f00-1fe2-11eb-9430-97fa813446ca.png"/>
+
+셀의 탑에 추가한 파랑색 레이어는 잘 보이나, 바텀의 빨강색 레이어는 보이지 않는것을 확인할 수 있습니다. 
+
+바텀 레이어의 y좌표를 셀 contentView의 maxY로 설정해주었는데, 레이어가 그 아래 방향으로 그려지다보니 셀의 범위 밖에 추가되어서 나타나는 문제였습니다.
+
+```swift
+private extension IssueDetailTableViewCell {
+    func configure() {
+        let height = CGFloat(1)
+        let topBorder = CALayer()
+        topBorder.backgroundColor = UIColor.blue.cgColor
+        topBorder.frame = CGRect(x: contentView.frame.minX,
+                                 y: contentView.frame.minY,
+                                 width: contentView.frame.width,
+                                 height: height)
+        contentView.layer.addSublayer(topBorder)
+        let bottomBorder = CALayer()
+        bottomBorder.backgroundColor = UIColor.red.cgColor
+        bottomBorder.frame = CGRect(x: contentView.frame.minX,
+                                    y: contentView.frame.maxY - height,
+                                    width: contentView.frame.width,
+                                    height: height)
+        contentView.layer.addSublayer(bottomBorder)
+    }
+}
+```
+
+바텀 레이어의 위치를 maxY에서 그려질 바텀 레이어의 height 만큼 빼주니 정상적으로 레이어가 표시되었습니다.
+
+<img width="40%" src="https://user-images.githubusercontent.com/50410213/98283363-ecbfe100-1fe2-11eb-9924-4c800a229382.png"/>
