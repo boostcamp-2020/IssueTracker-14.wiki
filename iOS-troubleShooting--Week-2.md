@@ -184,5 +184,54 @@ Swipe 액션으로 이슈를 Close 하는 기능을 서버와 연동하면서 �
 
 CollectionView를 여러번 리로드하여 비효율적이라고 생각할 수 있지만, DiffableDataSource를 적용하였으므로 서버에서 받아온 데이터에 변동이 없다면, 데이터소스의 스냅샷에 변동사항이 없어 CollectionView를 다시 리로드하지 않아 불필요한 리로드는 발생하지 않습니다.
 
+## 2020/11/5(목)
 
+#### 비동기 로직(네트워킹)의 테스트
+
+비동기로 동작하는 네트워킹 기능을 테스트하는 코드를 작성하였습니다.
+
+```swift
+func testSuccess() {
+    let networkService = NetworkService()
+    let request = IssueListEndPoint(path: .issues, method: .get)
+    networkService.userToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwiZW1haWwiOiJBQGIuYyIsIm5pY2tuYW1lIjoiQXNkZiIsImlhdCI6MTYwNDQ3ODg2N30.v0ZSPVEW3IyNMVVHPn2mHGUPGw7VeNpMJ3aechf62k4"
+    
+    networkService.request(requestType: request) { result in
+        switch result {
+        case let .success(data):
+            let decoder = JSONDecoder()
+            XCTAssertNoThrow(try? decoder.decode([Issue].self, from: data))
+        case let .failure(error):
+            XCTFail("네트워크 서버 연결 실패\(error)")
+        }
+    }
+}
+```
+
+실제 사용하는 API로 요청하여 알맞은 데이터가 오는지 테스트하려 했으나, 네트워크 통신이 비동기적으로 동작하여 네트워크 통신이 끝나기 전에 테스트케이스가 끝나버려 네트워크 통신의 결과와 관계없이 테스트가 항상 통과하는 문제가 있었습니다.
+
+테스트 케이스가 네트워크 통신이 완료될 때 까지 끝나지 않도록 해주기 위해 XCTestExpectation을 활용하여 해결하였습니다.
+
+```swift
+func testSuccess() {
+    let expectation = XCTestExpectation(description: "NetworkTaskExpectation")
+    defer { wait(for: [expectation], timeout: 5.0)}
+    let networkService = NetworkService()
+    let request = IssueListEndPoint(path: .issues, method: .get)
+    networkService.userToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwiZW1haWwiOiJBQGIuYyIsIm5pY2tuYW1lIjoiQXNkZiIsImlhdCI6MTYwNDQ3ODg2N30.v0ZSPVEW3IyNMVVHPn2mHGUPGw7VeNpMJ3aechf62k4"
+    
+    networkService.request(requestType: request) { result in
+        switch result {
+        case let .success(data):
+            let decoder = JSONDecoder()
+            XCTAssertNoThrow(try? decoder.decode([Issue].self, from: data))
+            expectation.fulfill()
+        case let .failure(error):
+            XCTFail("네트워크 서버 연결 실패\(error)")
+        }
+    }
+}
+```
+
+XCTestExpectation을 만들어주고 wats(for:timeout:)을 활용해 5초동안 expectation을 기다리도록 설정해주었습니다. 네트워킹에 성공하여 원하는 데이터를 받아왔을 때 fullfill을 호출해주어, 네트워크 통신이 완료될 때 까지 5초동안 테스트케이스가 끝나지 않고 기다리도록 작성하였습니다.
 
