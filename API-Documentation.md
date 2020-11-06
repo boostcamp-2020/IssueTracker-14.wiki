@@ -1,6 +1,6 @@
 ## Postman을 이용한 api 확인
 - 특이사항 : 로그인, 회원가입을 제외하고 요청시 header에 key: Authorization , value : bearer 'token' 넣어야됨
-- [Postman 열기](https://www.getpostman.com/collections/62e7c0817dba047903c8)
+- [Postman 열기](https://documenter.getpostman.com/view/12034644/TVYQ3F1U)
 ## User
 | 메소드 | 경로                                      | 짧은 설명                       | 링크 |
 | ------ | ----------------------------------------- | ------------------------------- | --- |
