@@ -1,4 +1,4 @@
-# Peer Session Week 1
+# Peer Session Week 2
 
 # 20201106(금)
 | Team 14 | Team 16 |
