@@ -126,7 +126,8 @@ window.makeKeyAndVisible()
 
 ####  Cordinator 패턴 업데이트
 - 씬이 많아지면서 아래와 같은 패턴을 적용하였습니다.
-![image](https://user-images.githubusercontent.com/54564170/98032745-cfaad700-1e57-11eb-8cc9-e3f4e8300be1.png)
+![image](https://user-images.githubusercontent.com/54564170/98335613-a56c3b80-2048-11eb-9907-e22c88968970.png)
+
 
 #### UI 밑그림 완료
 <img width="20%" alt="img-1 2020-11-04 오전 4 49 19" src="https://user-images.githubusercontent.com/54564170/98033720-3f6d9180-1e59-11eb-83ca-465f332ee56f.png">
