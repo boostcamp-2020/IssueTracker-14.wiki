@@ -161,7 +161,24 @@ config.trailingSwipeActionsConfigurationProvider = { indexPath in
 변경된 API에 맞게 UICollectionLayoutListConfiguration에서 SwipeAction을 설정해주어 해결하였습니다.
 
 #### git Action 적용
-- TO DO
+- git action template 문제
+
+  git action에서 iOS를 선택하면 자체적으로 주는 템플릿이 있습니다.
+![image](https://user-images.githubusercontent.com/54564170/98440938-1db52880-213f-11eb-9b3d-03244f48b177.png)
+
+MacOS에 시뮬레이터를 띄우는 방식인 것 같은데 stderr에 무엇인가 출력되면 fail로 처리됩니다.
+![image](https://user-images.githubusercontent.com/54564170/98441016-ba77c600-213f-11eb-84fc-21dc9aa52e09.png)
+이러한 stderr출력이 있어서 제대로 안되는 문제가 있어 
+device를 선택할 때
+```
+device=`instruments -s -devices | grep -oE 'iPhone.*?[^\(]+' | head -1 | awk '{$1=$1;print}'`
+```
+를 아래로 수정하였습니다.
+```
+device=`xcrun simctl list devices | grep -oE "iPhone.*?[^\(]+" | head -1  | awk '{$1=$1;print}'`
+```
+
+
 
 ## 2020/11/4(수)
 
