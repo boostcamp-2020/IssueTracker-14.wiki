@@ -325,6 +325,7 @@ private extension IssueDetailTableViewCell {
 #### Pull up View 작동 방식
 
 ![ezgif com-gif-maker (6)](https://user-images.githubusercontent.com/54564170/98445844-49470b80-215d-11eb-93d9-f148b88be2b1.gif)
+
 사용자가 통제하고 있다는 느낌을 주기 위해 터치중일 땐 pullUpView를 위아래로 움직일 수 있으며, 마지막 제스쳐에 따라 pullUpView를 보여줄지 결정합니다. 
 
 <br>
