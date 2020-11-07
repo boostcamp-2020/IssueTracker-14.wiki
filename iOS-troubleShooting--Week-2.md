@@ -321,3 +321,55 @@ private extension IssueDetailTableViewCell {
 <img width="20%" src="https://user-images.githubusercontent.com/54564170/98441334-f2cbd400-2140-11eb-9929-f1f6e4799827.png"/>
 
 이러한 pullUpView를 구현할 때 프로토타입 separator가 tableView이고, cell은 변화하지 않아 staticTableView로 구현하려 했습니다. 위아래로 끌어 당겨야 하기 때문에 UX측면에서 스크롤 기능이 없어야 하고 Close Button이 맨 아래쪽에 고정되어 있어야 했습니다. 하지만 staticTableView는 UITableViewController로만 사용이 가능했고 아래쪽에 Close Button을 고정하는 작업이 복잡했습니다. 따라서, 보다 직관적이고 가독성있는 코드를 위해  staticTableView가 아닌 UIView로 작업하였습니다.
+
+<br>
+
+#### Contains함수의 시간복잡도에 대한 고찰
+
+특정 범위 내에 값이 속한지 알고 싶을때 
+```swift
+(minY...maxY).contains(changedY)
+```
+
+
+```
+minY <= changedY && maxY <= changedY
+```
+
+둘중에 시간복잡도 관련 고민이 되어서 contains의 시간복잡도를 찾아봤습니다.
+
+Array와 Set의 contains는 문서에서 명확히 찾을 수 있었습니다
+
+- Array
+
+  <img width="500" alt="img-1 2020-11-08 오전 1 41 00" src="https://user-images.githubusercontent.com/54564170/98446859-13f1ec00-2164-11eb-85d6-b4b49a63bfe2.png">
+
+  [Apple array.contains Docs](https://developer.apple.com/documentation/swift/array/2945493-contains)
+
+  
+
+- Set
+
+  <img width="190" alt="img-1 2020-11-08 오전 1 41 04" src="https://user-images.githubusercontent.com/54564170/98446857-105e6500-2164-11eb-96cc-802f6cfffdfd.png">
+
+  [Apple set.contains Docs](https://developer.apple.com/documentation/swift/set/1540013-contains)
+
+  
+
+- ClosedRange
+
+  하지만 closedrange의 Contains에는 시간복잡도가 나와있지 않았습니다.
+
+  [Apple closedrange.contains Docs](https://developer.apple.com/documentation/swift/closedrange/1784630-contains)
+
+
+
+결국 apple github에서 구현방식을 찾아 볼 수 있었습니다.
+
+![image](https://user-images.githubusercontent.com/54564170/98446912-72b76580-2164-11eb-8e90-a204a21318fb.png)
+
+[Swift github about range](https://github.com/apple/swift/blob/main/stdlib/public/core/Range.swift)
+
+범위의 contians도 시간복잡도가 O(1)로 비교문 그대로 구현된 것을 확인할 수 있었습니다. 효율성이 같으니, 가독성을 위해 contains를 이용하기로 하였습니다.
+
+
