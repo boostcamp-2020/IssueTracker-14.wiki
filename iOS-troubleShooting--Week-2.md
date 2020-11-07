@@ -316,11 +316,16 @@ private extension IssueDetailTableViewCell {
 
 <img width="40%" src="https://user-images.githubusercontent.com/50410213/98283363-ecbfe100-1fe2-11eb-9924-4c800a229382.png"/>
 
-#### Pull up View 구현 방식
+#### Pull up View 구현 방식 staticTableView vs View
 
 <img width="20%" src="https://user-images.githubusercontent.com/54564170/98441334-f2cbd400-2140-11eb-9929-f1f6e4799827.png"/>
 
 이러한 pullUpView를 구현할 때 프로토타입 separator가 tableView이고, cell은 변화하지 않아 staticTableView로 구현하려 했습니다. 위아래로 끌어 당겨야 하기 때문에 UX측면에서 스크롤 기능이 없어야 하고 Close Button이 맨 아래쪽에 고정되어 있어야 했습니다. 하지만 staticTableView는 UITableViewController로만 사용이 가능했고 아래쪽에 Close Button을 고정하는 작업이 복잡했습니다. 따라서, 보다 직관적이고 가독성있는 코드를 위해  staticTableView가 아닌 UIView로 작업하였습니다.
+
+#### Pull up View 작동 방식
+
+![ezgif com-gif-maker (6)](https://user-images.githubusercontent.com/54564170/98445844-49470b80-215d-11eb-93d9-f148b88be2b1.gif)
+사용자가 통제하고 있다는 느낌을 주기 위해 터치중일 땐 pullUpView를 위아래로 움직일 수 있으며, 마지막 제스쳐에 따라 pullUpView를 보여줄지 결정합니다. 
 
 <br>
 
