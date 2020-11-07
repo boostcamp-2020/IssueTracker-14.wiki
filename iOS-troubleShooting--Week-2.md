@@ -320,4 +320,4 @@ private extension IssueDetailTableViewCell {
 
 <img width="20%" src="https://user-images.githubusercontent.com/54564170/98441334-f2cbd400-2140-11eb-9929-f1f6e4799827.png"/>
 
-이러한 pullUPView를 구성할 때 프로토 타입의 separator가 TableView이고, Cell들은 동적일 필요가 없어서 static Table View로 만드려고 생각하였습니다. 위아래로 끌어당겨야 하기 때문에 UX측면에서 스크롤 기능이 없어야 하고 Close Button이 맨 아래쪽에 고정되어있어야 했습니다. 하지만 static table View는 UITableViewController로만 사용이 가능했고 아래쪽에 Close Button을 고정하는 작업이 복잡했습니다. 따라서,  보다 직관적이고 가독성있는 코드를 위해  TableView가 아닌 UIView로 작업하였습니다.
+이러한 pullUpView를 구현할 때 프로토타입 separator가 tableView이고, cell은 변화하지 않아 staticTableView로 구현하려 했습니다. 위아래로 끌어 당겨야 하기 때문에 UX측면에서 스크롤 기능이 없어야 하고 Close Button이 맨 아래쪽에 고정되어 있어야 했습니다. 하지만 staticTableView는 UITableViewController로만 사용이 가능했고 아래쪽에 Close Button을 고정하는 작업이 복잡했습니다. 따라서, 보다 직관적이고 가독성있는 코드를 위해  staticTableView가 아닌 UIView로 작업하였습니다.
