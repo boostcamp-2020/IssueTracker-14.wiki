@@ -377,5 +377,9 @@ Array와 Set의 contains는 문서에서 명확히 찾을 수 있었습니다
 [Swift github about range](https://github.com/apple/swift/blob/main/stdlib/public/core/Range.swift)
 
 범위의 contians도 시간복잡도가 O(1)로 비교문 그대로 구현된 것을 확인할 수 있었습니다. 효율성이 같으니, 가독성을 위해 contains를 이용하기로 하였습니다.
+ 
+- ++  `~=` 연산자도 contains를 그대로 가져다 씁니다.
+
+![image](https://user-images.githubusercontent.com/54564170/98464741-2aea1a00-2208-11eb-91d9-5f874c8371ea.png)
 
 
