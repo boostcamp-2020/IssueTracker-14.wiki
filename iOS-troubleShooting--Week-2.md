@@ -112,7 +112,6 @@ window.makeKeyAndVisible()
 SceneDelegate에서는 반드시 아래와 같이 `UIWindowScene`을 이용하여 window를 만들어줘야합니다.
 
 ```swift
-guard let windowScene = scene as? UIWindowScene else { return }
 //func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) 내에 선언
 
  // SceneDelegate
