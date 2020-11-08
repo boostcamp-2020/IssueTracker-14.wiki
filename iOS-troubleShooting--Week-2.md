@@ -339,7 +339,7 @@ private extension IssueDetailTableViewCell {
 
 
 ```
-minY <= changedY && maxY <= changedY
+minY <= changedY && maxY >= changedY
 ```
 
 둘중에 시간복잡도 관련 고민이 되어서 contains의 시간복잡도를 찾아봤습니다.
