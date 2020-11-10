@@ -12,7 +12,8 @@
 
 참고: https://developer.apple.com/forums/thread/651533
 
-<img width="30%" alt="스크린샷 2020-11-02 오후 9 00 38" src="https://user-images.githubusercontent.com/50410213/97875332-9130f180-1d5d-11eb-9fcb-e003ce5e9820.png">
+<img width="30%" alt="스크린샷 2020-11-10 오후 1 46 18" src="https://user-images.githubusercontent.com/50410213/98628973-2bdf9080-235b-11eb-8bd4-dafb6cc848c2.png">
+
 
 <br>
 
