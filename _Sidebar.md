@@ -52,6 +52,7 @@
     <summary>⚙️ Backend</summary>
 
 - [docker](https://github.com/boostcamp-2020/IssueTracker-14/wiki/Docker-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%97%85%EB%A1%9C%EB%93%9C)
+- [sequelize-transaction](https://github.com/boostcamp-2020/IssueTracker-14/wiki/sequelize-transaction)
 </details>
 <details>
     <summary>🍎 iOS</summary>
