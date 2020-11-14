@@ -67,7 +67,7 @@
 #### 아쉬웠던 점
 - 수면패턴이 불규칙했던 점이 아쉽습니다.
 #### 시도해 볼 점
-- SwiftUI, ComBine, CoreData 강화
+- SwiftUI, ComBine, CoreData 학습
 
 ### S065 홍동현
 #### 좋았던 점
